@@ -1,0 +1,44 @@
+{
+  "cliente": {
+    "id": 12345,
+    "nome": "João Silva",
+    "cpf": "123.456.789-00",
+    "email": "joao.silva@email.com",
+    "telefone": "+55 19 99999-8888",
+    "ativo": true,
+    "data_cadastro": "2026-04-14",
+    "pontuacao_fidelidade": 350.5,
+    
+    "endereco": {
+      "rua": "Rua das Flores",
+      "numero": 150,
+      "complemento": "Apto 202",
+      "bairro": "Centro",
+      "cidade": "Campinas",
+      "estado": "SP",
+      "cep": "13000-000",
+      "pais": "Brasil"
+    },
+
+    "contato": {
+      "telefone_secundario": "+55 19 98888-7777",
+      "whatsapp": true,
+      "preferencia_contato": "email"
+    },
+
+    "historico_pedidos": [
+      {
+        "pedido_id": 1001,
+        "valor_total": 250.75,
+        "status": "entregue"
+      },
+      {
+        "pedido_id": 1002,
+        "valor_total": 99.90,
+        "status": "em_transporte"
+      }
+    ],
+
+    "tags": ["vip", "frequente", "newsletter"]
+  }
+}
